@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NearbyBites
 
 A full-stack restaurant discovery and management platform built with React, Node.js, Express, and MongoDB.
